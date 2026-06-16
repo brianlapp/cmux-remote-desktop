@@ -1,0 +1,16 @@
+{
+  "scripts": {
+    "test": "node --test client-core.test.js launcher.test.js privacy.test.js",
+    "start": "node server.js",
+    "launch": "./launch.sh",
+    "test:browser": "node --test chat-raw-fallback.test.js composer-layout.test.js scroll-retention.test.js"
+  },
+  "dependencies": {
+    "ws": "^8.21.0"
+  },
+  "name": "cmux-remote-desktop",
+  "private": "true",
+  "devDependencies": {
+    "playwright": "^1.61.0"
+  }
+}
